@@ -1,1 +1,121 @@
+header {
+    background-color: #D71920;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    border-radius: 10px 10px 0px 0px;
+}
 
+Nav {
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10px;
+    margin: 5px;
+}
+
+nav li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    align-items: last baseline;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+}
+
+main {
+    padding: 20px;
+}
+
+.introduction {
+    text-align: center;
+    padding: 20px;
+    border: 0cm;
+    background-color: #F8F8F8;
+}
+
+section[class="About Tony Elumelu"] {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    background-color: #F8F8F8;
+    
+}
+
+section[class="Major Achievements"] {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    direction: rtl;
+    gap: 20px;
+    padding: 20px;
+}
+
+.content-Achievement {
+    direction: ltr;
+}
+
+h2[class="Achievements"] {
+    text-align: center;
+}
+
+section[class="contributions"] {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+section[class="contributions"] div {
+    padding: 20px;
+    background-color: #F8F8F8;
+    border-radius: 1em;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+section[class="contributions"] div:hover {  
+    box-shadow: none;
+}
+
+section[class="table2"] {
+    text-align: center;
+    padding: 20px;
+}
+
+table {
+    margin: 0 auto;
+    width: 80%;
+    border: #44505c;
+    border-radius: 10px;
+}
+th, td {
+    border: #44505c solid 1px;
+    padding: 10px;
+    text-align: left;
+}
+
+footer {
+    background-color: #D71920;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 0px 0px 10px 10px;
+}
+
+footer li a {
+    display: inline;
+    margin: 0 10px;
+    color: white;
+    text-decoration: none; 
+}
+
+footer li a:hover {
+    text-decoration: underline;
+    padding: 5px;
+    border: #44505c solid 1px;
+    border-radius: 5px;
+    background-color: #44505c;
+}
