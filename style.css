@@ -37,7 +37,7 @@ main {
     background-color: #F8F8F8;
 }
 
-section[class="About Tony Elumelu"] {
+.About-Tony {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
@@ -46,7 +46,7 @@ section[class="About Tony Elumelu"] {
     
 }
 
-section[class="Major Achievements"] {
+.Major-Achievements {
     display: grid;
     grid-template-columns: 1fr 1fr;
     direction: rtl;
@@ -69,18 +69,18 @@ section[class="contributions"] {
     padding: 20px;
 }
 
-section[class="contributions"] div {
+.contributions div {
     padding: 20px;
     background-color: #F8F8F8;
     border-radius: 1em;
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
 }
 
-section[class="contributions"] div:hover {  
+.contributions div:hover {  
     box-shadow: none;
 }
 
-section[class="table2"] {
+.table2 {
     text-align: center;
     padding: 20px;
 }
